@@ -5,19 +5,19 @@ Ian Holloway, Ph.D.
 2026-11-29
 
 Hiring Manager
-Applied Research Associates, Inc. (ARA)
+Stellar Sciences
 
 Dear Hiring Manager,
 
-With an active Top Secret clearance, a Ph.D. in Applied Science and Math, and extensive hands-on experience as a Principal Investigator and Computational Scientist at Riverside Research specializing in Computational Electromagnetics (CEM), I am writing to express my strong interest in the Senior Computational Electromagnetics Scientist position at Applied Research Associates (ARA) in Dayton, OH.
+With a Ph.D. in Applied Science and Math, an active Top Secret clearance, and extensive hands-on experience as a Scientific Software Developer and Principal Investigator at Riverside Research, I am writing to express my strong interest in the Scientific Software Developer position at Stellar Sciences in Dayton, OH.
 
-Throughout my career, I have focused on advancing computational modeling and simulation for complex electromagnetic phenomena, high-performance computing (HPC), and numerical optimization. My background directly aligns with ARA’s core needs in CEM software development, large-scale linear solvers, and R&D leadership:
+Throughout my career, I have focused on designing, developing, and optimizing high-performance scientific software and simulation codes across complex technical domains, including computational electromagnetics (CEM), computational fluid dynamics (CFD), spectral unmixing, and machine learning. My background directly aligns with Stellar Sciences' core needs in scientific software engineering and high-performance computing:
 
-- **Computational Electromagnetics & Large-Scale Solvers:** Developed robust full-wave and asymptotic electromagnetic codes, specializing in advanced numerical linear algebra, $H^2$ matrix LU factorization and solvers for large-scale CEM problems, and parallelization using MPI and OpenMP.
-- **AI/ML & Advanced Simulation:** Researched and applied machine learning (TensorFlow/Keras) to accelerate physical simulations (such as the Boltzmann equation) and developed statistical unmixing and tensor compression algorithms for complex data analysis.
-- **Technical Leadership & Proposal Development:** Served as Principal Investigator on multiple internal research and development (IRAD) projects, successfully authoring contract proposals, technical reports, and leading multidisciplinary research initiatives from mathematical derivation to implementation.
+- **C++ & Object-Oriented Development:** Extensive professional experience writing robust, high-performance C++ and Python code for complex mathematical modeling, numerical solvers, and parallel architectures.
+- **High-Performance Computing (HPC):** Proven track record developing and scaling scientific software using MPI, OpenMP, and advanced linear algebra routines ($H^2$ matrix solvers and low-rank tensor compressions) on Linux environments.
+- **Scientific Simulation & AI/ML Integration:** Built full-wave and asymptotic electromagnetic simulation codes, and applied machine learning frameworks (TensorFlow/Keras) to accelerate physical modeling.
 
-I am enthusiastic about the opportunity to lead multidisciplinary teams, mentor junior scientists, and help transition emerging research in CEM and AI/ML-based surrogates into operational solutions at ARA. 
+I am enthusiastic about collaborating with Stellar Sciences' team of scientists and software engineers to build clean, extensible, and high-quality software solving challenging real-world problems.
 
 Thank you for your time and consideration.
 
