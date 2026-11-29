@@ -5,19 +5,19 @@ Ian Holloway, Ph.D.
 2026-11-29
 
 Hiring Manager
-Voyager Technologies
+Applied Research Associates, Inc. (ARA)
 
 Dear Hiring Manager,
 
-With a Ph.D. in Applied Science and Math, extensive experience as a Principal Investigator and Computational Scientist at Riverside Research, and a deep foundation in high-performance computing, numerical optimization, and machine learning, I am writing to express my strong interest in the Staff Computational Scientist – Accelerated Differentiable Multiphysics position at Voyager Technologies.
+With an active Top Secret clearance, a Ph.D. in Applied Science and Math, and extensive hands-on experience as a Principal Investigator and Computational Scientist at Riverside Research specializing in Computational Electromagnetics (CEM), I am writing to express my strong interest in the Senior Computational Electromagnetics Scientist position at Applied Research Associates (ARA) in Dayton, OH.
 
-Throughout my career, I have specialized in building and accelerating high-performance simulation tools for complex physical systems, including computational electromagnetics (CEM), computational fluid dynamics (CFD), and scientific machine learning. My expertise directly aligns with Voyager's mission to develop fast, verified simulation kernels and advanced computational platforms:
+Throughout my career, I have focused on advancing computational modeling and simulation for complex electromagnetic phenomena, high-performance computing (HPC), and numerical optimization. My background directly aligns with ARA’s core needs in CEM software development, large-scale linear solvers, and R&D leadership:
 
-- **High-Performance & Parallel Computing:** Developed robust full-wave and asymptotic electromagnetic codes as well as spectral data processing algorithms utilizing MPI, OpenMP, Python, C++, and optimized linear algebra solvers ($H^2$ matrix factorizations and low-rank tensor compressions).
-- **Scientific ML & Optimization:** Accelerated complex physical simulations (such as the Boltzmann equation) using neural networks (TensorFlow/Keras), genetic algorithms, and data-fitting workflows.
-- **R&D Leadership:** Served as Principal Investigator on multiple IRADs and research initiatives, owning the end-to-end development of advanced computational tools from mathematical derivation to performance profiling and verification against physical experiments.
+- **Computational Electromagnetics & Large-Scale Solvers:** Developed robust full-wave and asymptotic electromagnetic codes, specializing in advanced numerical linear algebra, $H^2$ matrix LU factorization and solvers for large-scale CEM problems, and parallelization using MPI and OpenMP.
+- **AI/ML & Advanced Simulation:** Researched and applied machine learning (TensorFlow/Keras) to accelerate physical simulations (such as the Boltzmann equation) and developed statistical unmixing and tensor compression algorithms for complex data analysis.
+- **Technical Leadership & Proposal Development:** Served as Principal Investigator on multiple internal research and development (IRAD) projects, successfully authoring contract proposals, technical reports, and leading multidisciplinary research initiatives from mathematical derivation to implementation.
 
-I am eager to bring my expertise in scientific computing, mathematical modeling, and algorithm optimization to Voyager’s Advanced Technology Group to help build state-of-the-art AI-native engineering platforms and accelerated simulation capabilities.
+I am enthusiastic about the opportunity to lead multidisciplinary teams, mentor junior scientists, and help transition emerging research in CEM and AI/ML-based surrogates into operational solutions at ARA. 
 
 Thank you for your time and consideration.
 
