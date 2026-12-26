@@ -17,6 +17,9 @@
 career path?
 AI
 
+Can I direct retirement contributions to stifel?
+Are there bonuses?
+
 
 
 ## Notes

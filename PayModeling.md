@@ -46,7 +46,8 @@ Assuming total retirement contributions are kept constant at current levels ($31
    - Employee Stifel Contribution: $5,200
    - Net Pre-Tax Cash / Disposable Income: **$169,800**
 
-*Conclusion:* Stellar Science at $175K base provides the highest pre-tax cash flow (~$37K more than Riverside 2027), followed by Stellar at $170K.
+*Conclusion:* Stellar Science at $175K base provides the highest pre-tax cash flow (~$37K more than Riverside 2027), followed by Stellar at $170K. To match the lower Stellar option ($170K base) at Riverside, you would need a Riverside base salary of **$186,190**.
+
 
 
 
