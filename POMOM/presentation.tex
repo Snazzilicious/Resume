@@ -1,0 +1,117 @@
+\documentclass{beamer}
+
+\usetheme{metropolis}
+
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
+\newcommand{\Div}[0]{\nabla\cdot}
+\newcommand{\Curl}[0]{\nabla\times}
+
+\title{Hybrid PO-MOM Methods}
+\author{Ian Holloway}
+\date{12/28/26}
+
+\begin{document}
+
+\maketitle
+
+\begin{frame}{Problem Statement and Motivation}
+    \begin{itemize}
+        \item \textbf{Full wave methods:} Accurate, but slow ($O(N^{1.5}\log N)$)
+        \item \textbf{Asymptotic methods:} Fast ($O(N)$), but approximate (valid for large, smooth scatterers)
+        \item \textbf{Goal:} Combine ray-tracing/asymptotics with full-wave MOM in a consistent mathematical framework.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Solution Overview}
+    \begin{itemize}
+        \item In CEM, an excitation induces surface currents which radiate the scattered field.
+        \item We show that MFIE-MOM and PO-SBR compute equivalent surface currents.
+        \item High-frequency asymptotic assumptions sparsify the sphere of influence and treat surfaces as impenetrable.
+        \item Judicious application of these assumptions yields a hybrid method.
+    \end{itemize}
+    \vspace{-3.0em}
+    \centering
+    \includegraphics[width=1.2\textheight]{CEMSetup.png}
+\end{frame}
+
+\begin{frame}{Introduction to MOM}
+    \begin{itemize}
+        \item Operator equation: $L(\mathbf{J}) = \mathbf{B}$
+        \begin{itemize}
+            \item $L$ computes the radiated field from the surface current $\mathbf{J}$.
+            \item $\mathbf{B}$ is determined by the boundary conditions (e.g., incident fields).
+        \end{itemize}
+        \item Galerkin / projection discretization:
+        \begin{equation*}
+            \langle \mathbf{f}_i, L(\mathbf{f}_j) \rangle a_j = \langle \mathbf{f}_i, \mathbf{B} \rangle
+        \end{equation*}
+        \item Results in a dense matrix equation.
+        \item Terminology: \textbf{Source} domain for basis functions ($\mathbf{f}_j$), \textbf{Field} domain for test functions ($\mathbf{f}_i$).
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Introduction to PO-SBR}
+    \begin{itemize}
+        \item Ray tracing approach:
+        \begin{enumerate}
+            \item Shoot initial excitation rays.
+            \item Compute hit currents: $\mathbf{J} = 2\hat{n}\times\mathbf{H}_i$.
+            \item Compute reflected rays and propagate.
+            \item Iterate until convergence or queue is empty.
+        \end{enumerate}
+    \end{itemize}
+    \vspace{-1.0em}
+    \centering
+    \includegraphics[width=1.2\textheight]{RayStrike.png}
+\end{frame}
+
+\begin{frame}{Derivation of PO-SBR from MFIE}
+    \begin{itemize}
+        \item MFIE problem: $2\hat{n}\times\mathbf{H} = \mathbf{J} - 2\hat{n}\times L(\mathbf{J})$
+        \item Decompose into subdomains:
+        \begin{equation*}
+            2\hat{n}\times\mathbf{H}_i + \sum_j 2\hat{n}\times L(\mathbf{J}_j) = \mathbf{J}_i - 2\hat{n}\times L(\mathbf{J}_i)
+        \end{equation*}
+        \item Assuming each subdomain is flat: $2\hat{n}\times\mathbf{H}_i + \sum_j 2\hat{n}\times L(\mathbf{J}_j) = \mathbf{J}_i$
+        \item Stationary Phase approximation: subdomain radiates in a single direction per Snell's law.
+        \item Suggests iterative ray-tracing algorithm:
+        \begin{enumerate}
+            \item Impose excitation on the surface.
+            \item Compute partial induced currents.
+            \item Radiate to visible subdomains.
+            \item Iterate until convergence.
+        \end{enumerate}
+    \end{itemize}
+    \begin{tikzpicture}[remember picture, overlay]
+        \node[anchor=south east] at ([xshift=-0.5cm, yshift=0.5cm]current page.south east) {
+            \includegraphics[width=0.39\textwidth]{StationaryPhase.png}
+        };
+    \end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Hybrid Methods}
+    \begin{itemize}
+        \item Break domain into asymptotic and full-wave subdomains.
+        \item Asymptotic subdomains treat surfaces as impenetrable, reflecting all radiation outward (casting shadows).
+        \item Expressed within the same MFIE-MOM matrix framework, with shadow interactions zeroed out (sparsified).
+        \item Solved either iteratively or via direct block-coupled matrix systems.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Sparsified Impedance Matrix Structure}
+    \centering
+    \includegraphics[width=1.0\textwidth,height=1.0\textheight,keepaspectratio]{Sparse.png}
+\end{frame}
+
+\begin{frame}{Conclusion}
+    \centering
+    \textbf{Thank you! Questions?}
+\end{frame}
+
+\end{document}
